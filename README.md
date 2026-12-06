@@ -1,3 +1,0 @@
-# COMP_TP2
-# COMP_TP2
-# COMP_TP2
