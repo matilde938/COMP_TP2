@@ -29,15 +29,9 @@ int main(int argc, char** argv) {
 
     
     table = compileProgram(root);
-<<<<<<< HEAD
     printf("\nTabela de simbolos:\n");
     printTable(table);
     printf("\nCodigo de tres enderecos:\n");
-=======
-    printf("\nTabela de símbolos:\n");
-    printTable(table);
-    printf("\nCódigo de três endereços:\n");
->>>>>>> 7a36d8aa746aba9debfd68abc8d787a8934b5637
     printInstrs();
     out = fopen(asmName, "w");
     if (!out) {
@@ -45,11 +39,7 @@ int main(int argc, char** argv) {
       return 1;
     }
     printMIPS(out);
-<<<<<<< HEAD
     printf("\nCodigo MIPS em %s\n:", asmName);
-=======
-    printf("\nCódigo MIPS em %s\n:", asmName);
->>>>>>> 7a36d8aa746aba9debfd68abc8d787a8934b5637
     printMIPS(stdout);
     fclose(out);
     return 0;
